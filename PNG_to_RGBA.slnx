@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PNG_to_RGBA.vcxproj" Id="ed0c987c-66f5-4bbe-a90c-69d2c1321dd1" />
+</Solution>
